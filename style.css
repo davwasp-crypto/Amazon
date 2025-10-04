@@ -1,0 +1,90 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    margin: 0;
+    background-color: #131921;
+}
+#logoamazon{
+    width: 100px;
+}
+.menu{
+    background-color: #232f3e;
+    margin: 0;
+}
+.menu a{
+    background-color: #232f3e;
+    margin: 10px;
+    color: white;
+}
+.shop{
+    background-color: rgb(255, 102, 0);
+    color: white;
+    text-align: center;
+}
+#sfondo{
+width: 100%;
+}
+.titolo{
+    font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: left;
+}
+.blue{
+    color: blue;
+    font-size: 10px;
+}
+.riga{
+    display: flex;
+    gap: 15px;
+}
+.riga img{
+    border-radius: 8px;
+    height: auto;
+    width: 25%
+}
+.visorear{
+    padding: 15px 0 15px 0;
+    border-radius: 8px;
+     width:100%;
+      height:auto    
+}
+p{
+     font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: center;
+}
+.gaming{
+    font-size: 10px;
+    color: blue;
+}
+.cassa{
+    padding: 15px 0 15px 0;
+    border-radius: 8px;
+     width:100%;
+      height:auto 
+}
+.audio{
+    font-size: 10px;
+    color: blue;
+}
+h4{
+    margin-bottom: 0;
+    text-decoration: underline;
+    cursor: pointer;
+    text-align: center;
+    color: white;
+    background-color: #232f3e;
+}
+.logobasso{
+    margin: 0;
+    display:block; margin: 50px auto 0 auto; width:300px
+}
+.bottom{
+    background-color: #131921;
+}
+.logobasso, .bottom{
+    margin: 0;
+}
